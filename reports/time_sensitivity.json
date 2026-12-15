@@ -1,0 +1,34 @@
+{
+  "0": {
+    "passed": false,
+    "reason": "Accepted coarse pilot unavailable"
+  },
+  "5": {
+    "BF_absolute_difference": 0.000618254617583136,
+    "passed": true,
+    "tracer": {
+      "baffling_factor": 0.4083656619594557,
+      "tau": 2756.591891373271,
+      "minC": 7.91834381919e-192,
+      "maxC": 0.99995469698,
+      "mass_error": -2.98850687444838e-09,
+      "tail_fraction": 3.437374549815544e-10,
+      "finished": true,
+      "passed": true
+    }
+  },
+  "11": {
+    "BF_absolute_difference": 0.000978095809750723,
+    "passed": true,
+    "tracer": {
+      "baffling_factor": 0.650577902622737,
+      "tau": 2633.1526959969,
+      "minC": 0.0,
+      "maxC": 0.999878331148,
+      "mass_error": 1.1914877213936171e-09,
+      "tail_fraction": 1.3258146456242253e-22,
+      "finished": true,
+      "passed": true
+    }
+  }
+}

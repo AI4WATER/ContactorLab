@@ -1,0 +1,15 @@
+{
+  "app": "ContactorLab Expanded",
+  "release_date": "2026-12-09",
+  "training_cases": 258,
+  "validation_cases": 88,
+  "accepted_use": {
+    "date": "2026-12-09",
+    "basis": "User accepted reported prediction errors for a separate app",
+    "statistical_thresholds_changed": false
+  },
+  "source_models": {
+    "model.json": "cd82fb96d1a185d7894cf86c8da1d27ec83f5cf96ede45209bcd839bc1d42d75",
+    "rtd_model.json": "79f53884dc78c44f43b16e2ff312c5c388b7e56370881daffb0f984779f8ba1d"
+  }
+}

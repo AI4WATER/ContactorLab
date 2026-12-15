@@ -1,0 +1,11 @@
+{
+  "validation_predictions": 88,
+  "max_scalar_bf_difference": 1.6653345369377348e-15,
+  "all_five_counts_enabled": true,
+  "finite_velocity": true,
+  "monotone_cumulative_RTD": true,
+  "exports_checked": true,
+  "out_of_bounds_rejected": true,
+  "page_errors": [],
+  "max_RTD_BF_difference": 1.6231032073932283e-09
+}

@@ -1,0 +1,314 @@
+{
+  "flow": {
+    "3": {
+      "new_held_out": {
+        "count": 10,
+        "bf_MAE": 0.022547678760151187,
+        "bf_max_absolute_error": 0.06498617838899085,
+        "velocity_mean_relative_L2": 0.24938983585459185,
+        "velocity_max_relative_L2": 0.4379889491118383,
+        "eligible": false
+      },
+      "historical_held_out": {
+        "count": 10,
+        "bf_MAE": 0.007517686009351199,
+        "bf_max_absolute_error": 0.03639083676116134,
+        "velocity_mean_relative_L2": 0.10263706775968981,
+        "velocity_max_relative_L2": 0.23751725388923628,
+        "eligible": true
+      },
+      "expansion_held_out": {
+        "count": 8,
+        "bf_MAE": 0.025723927728420887,
+        "bf_max_absolute_error": 0.06498617838899085,
+        "velocity_mean_relative_L2": 0.2665869881030417,
+        "velocity_max_relative_L2": 0.4379889491118383,
+        "eligible": false
+      },
+      "infill_held_out": {
+        "count": 2,
+        "bf_MAE": 0.00984268288707238,
+        "bf_max_absolute_error": 0.015972762035074806,
+        "velocity_mean_relative_L2": 0.18060122686079239,
+        "velocity_max_relative_L2": 0.18658763017990385,
+        "eligible": false
+      },
+      "all_held_out": {
+        "bf_MAE": 0.015032682384751191,
+        "bf_max_absolute_error": 0.06498617838899085,
+        "bf_MAPE": 0.04051984064516466,
+        "velocity_mean_relative_L2": 0.1760134518071408,
+        "velocity_max_relative_L2": 0.4379889491118383
+      },
+      "accepted_training": 52,
+      "statistical_gate_passed": false,
+      "release_eligible": false,
+      "release_note": "Candidate review required: mesh/time-step sensitivity, failed-design coverage, and inlet/outlet family handling in GUI."
+    },
+    "5": {
+      "new_held_out": {
+        "count": 8,
+        "bf_MAE": 0.02361716655898949,
+        "bf_max_absolute_error": 0.05867905555219466,
+        "velocity_mean_relative_L2": 0.35194682483454454,
+        "velocity_max_relative_L2": 0.716680263945117,
+        "eligible": false
+      },
+      "historical_held_out": {
+        "count": 9,
+        "bf_MAE": 0.007328828035728097,
+        "bf_max_absolute_error": 0.014257456614752084,
+        "velocity_mean_relative_L2": 0.16308169834129363,
+        "velocity_max_relative_L2": 0.24893048894968378,
+        "eligible": true
+      },
+      "expansion_held_out": {
+        "count": 6,
+        "bf_MAE": 0.029163362631616684,
+        "bf_max_absolute_error": 0.05867905555219466,
+        "velocity_mean_relative_L2": 0.4437248039765523,
+        "velocity_max_relative_L2": 0.716680263945117,
+        "eligible": false
+      },
+      "infill_held_out": {
+        "count": 2,
+        "bf_MAE": 0.006978578341107905,
+        "bf_max_absolute_error": 0.008104836338620136,
+        "velocity_mean_relative_L2": 0.07661288740852133,
+        "velocity_max_relative_L2": 0.11271016075779852,
+        "eligible": false
+      },
+      "all_held_out": {
+        "bf_MAE": 0.01499392851726287,
+        "bf_max_absolute_error": 0.05867905555219466,
+        "bf_MAPE": 0.027661788846517488,
+        "velocity_mean_relative_L2": 0.2519594049263528,
+        "velocity_max_relative_L2": 0.716680263945117
+      },
+      "accepted_training": 49,
+      "statistical_gate_passed": false,
+      "release_eligible": false,
+      "release_note": "Candidate review required: mesh/time-step sensitivity, failed-design coverage, and inlet/outlet family handling in GUI."
+    },
+    "7": {
+      "new_held_out": {
+        "count": 11,
+        "bf_MAE": 0.0074058979522792605,
+        "bf_max_absolute_error": 0.0269076920857656,
+        "velocity_mean_relative_L2": 0.24028134076716895,
+        "velocity_max_relative_L2": 0.6119845923406612,
+        "eligible": false
+      },
+      "historical_held_out": {
+        "count": 8,
+        "bf_MAE": 0.003944881626224195,
+        "bf_max_absolute_error": 0.008067550342141572,
+        "velocity_mean_relative_L2": 0.09337510516107253,
+        "velocity_max_relative_L2": 0.16129082563793373,
+        "eligible": true
+      },
+      "expansion_held_out": {
+        "count": 7,
+        "bf_MAE": 0.010028906392050492,
+        "bf_max_absolute_error": 0.0269076920857656,
+        "velocity_mean_relative_L2": 0.316170693284794,
+        "velocity_max_relative_L2": 0.6119845923406612,
+        "eligible": false
+      },
+      "infill_held_out": {
+        "count": 4,
+        "bf_MAE": 0.0028156331826796055,
+        "bf_max_absolute_error": 0.0061578672676873,
+        "velocity_mean_relative_L2": 0.10747497386132507,
+        "velocity_max_relative_L2": 0.16431771170177925,
+        "eligible": false
+      },
+      "all_held_out": {
+        "bf_MAE": 0.005948627920256075,
+        "bf_max_absolute_error": 0.0269076920857656,
+        "bf_MAPE": 0.010787312351772887,
+        "velocity_mean_relative_L2": 0.1784260836698652,
+        "velocity_max_relative_L2": 0.6119845923406612
+      },
+      "accepted_training": 59,
+      "statistical_gate_passed": false,
+      "release_eligible": false,
+      "release_note": "Candidate review required: mesh/time-step sensitivity, failed-design coverage, and inlet/outlet family handling in GUI."
+    },
+    "9": {
+      "new_held_out": {
+        "count": 9,
+        "bf_MAE": 0.014904464150309006,
+        "bf_max_absolute_error": 0.033977244587462874,
+        "velocity_mean_relative_L2": 0.2581567514048475,
+        "velocity_max_relative_L2": 0.4960414071255784,
+        "eligible": false
+      },
+      "historical_held_out": {
+        "count": 6,
+        "bf_MAE": 0.0017716310890251163,
+        "bf_max_absolute_error": 0.0035753628236733226,
+        "velocity_mean_relative_L2": 0.07275526653789954,
+        "velocity_max_relative_L2": 0.1382100402697556,
+        "eligible": true
+      },
+      "expansion_held_out": {
+        "count": 7,
+        "bf_MAE": 0.01744522353781424,
+        "bf_max_absolute_error": 0.033977244587462874,
+        "velocity_mean_relative_L2": 0.3040085161296434,
+        "velocity_max_relative_L2": 0.4960414071255784,
+        "eligible": false
+      },
+      "infill_held_out": {
+        "count": 2,
+        "bf_MAE": 0.006011806294040689,
+        "bf_max_absolute_error": 0.006147636975087467,
+        "velocity_mean_relative_L2": 0.0976755748680618,
+        "velocity_max_relative_L2": 0.1515433016401466,
+        "eligible": false
+      },
+      "all_held_out": {
+        "bf_MAE": 0.00965133092579545,
+        "bf_max_absolute_error": 0.033977244587462874,
+        "bf_MAPE": 0.014898652286609908,
+        "velocity_mean_relative_L2": 0.18399615745806833,
+        "velocity_max_relative_L2": 0.4960414071255784
+      },
+      "accepted_training": 45,
+      "statistical_gate_passed": false,
+      "release_eligible": false,
+      "release_note": "Candidate review required: mesh/time-step sensitivity, failed-design coverage, and inlet/outlet family handling in GUI."
+    },
+    "11": {
+      "new_held_out": {
+        "count": 11,
+        "bf_MAE": 0.009289150533159455,
+        "bf_max_absolute_error": 0.023096071235945703,
+        "velocity_mean_relative_L2": 0.24587184802262588,
+        "velocity_max_relative_L2": 0.42337136368073486,
+        "eligible": false
+      },
+      "historical_held_out": {
+        "count": 6,
+        "bf_MAE": 0.0074241320036268306,
+        "bf_max_absolute_error": 0.01703091475707419,
+        "velocity_mean_relative_L2": 0.0731215876141002,
+        "velocity_max_relative_L2": 0.11168706140738957,
+        "eligible": true
+      },
+      "expansion_held_out": {
+        "count": 8,
+        "bf_MAE": 0.009799052351546489,
+        "bf_max_absolute_error": 0.023096071235945703,
+        "velocity_mean_relative_L2": 0.2995331576442145,
+        "velocity_max_relative_L2": 0.42337136368073486,
+        "eligible": false
+      },
+      "infill_held_out": {
+        "count": 3,
+        "bf_MAE": 0.00792941235079403,
+        "bf_max_absolute_error": 0.016606411284825096,
+        "velocity_mean_relative_L2": 0.10277502236505622,
+        "velocity_max_relative_L2": 0.18747507908200153,
+        "eligible": false
+      },
+      "all_held_out": {
+        "bf_MAE": 0.008630908699206763,
+        "bf_max_absolute_error": 0.023096071235945703,
+        "bf_MAPE": 0.013586998703195496,
+        "velocity_mean_relative_L2": 0.18490116787844033,
+        "velocity_max_relative_L2": 0.42337136368073486
+      },
+      "accepted_training": 53,
+      "statistical_gate_passed": false,
+      "release_eligible": false,
+      "release_note": "Candidate review required: mesh/time-step sensitivity, failed-design coverage, and inlet/outlet family handling in GUI."
+    }
+  },
+  "mesh": {
+    "0": {
+      "passed": false,
+      "reason": "Coarse/fine pair incomplete or rejected"
+    },
+    "5": {
+      "BF_absolute_difference": 0.0010986459384164649,
+      "velocity_relative_L2_coarse_vs_fine": 0.08335306104346649,
+      "passed": true
+    },
+    "11": {
+      "BF_absolute_difference": 0.013217145694408683,
+      "velocity_relative_L2_coarse_vs_fine": 0.08561492275730367,
+      "passed": true
+    }
+  },
+  "timestep": {
+    "0": {
+      "passed": false,
+      "reason": "Accepted coarse pilot unavailable"
+    },
+    "5": {
+      "BF_absolute_difference": 0.000618254617583136,
+      "passed": true,
+      "tracer": {
+        "baffling_factor": 0.4083656619594557,
+        "tau": 2756.591891373271,
+        "minC": 7.91834381919e-192,
+        "maxC": 0.99995469698,
+        "mass_error": -2.98850687444838e-09,
+        "tail_fraction": 3.437374549815544e-10,
+        "finished": true,
+        "passed": true
+      }
+    },
+    "11": {
+      "BF_absolute_difference": 0.000978095809750723,
+      "passed": true,
+      "tracer": {
+        "baffling_factor": 0.650577902622737,
+        "tau": 2633.1526959969,
+        "minC": 0.0,
+        "maxC": 0.999878331148,
+        "mass_error": 1.1914877213936171e-09,
+        "tail_fraction": 1.3258146456242253e-22,
+        "finished": true,
+        "passed": true
+      }
+    }
+  },
+  "tracer": {
+    "3": {
+      "count": 10,
+      "curve_mean_relative_L2": 0.36488744485373126,
+      "cdf_mean_max_error": 0.08045382350553401,
+      "bf_MAE": 0.06431712617965164
+    },
+    "5": {
+      "count": 8,
+      "curve_mean_relative_L2": 0.21393804969678348,
+      "cdf_mean_max_error": 0.06403557503834079,
+      "bf_MAE": 0.06637840274122397
+    },
+    "7": {
+      "count": 11,
+      "curve_mean_relative_L2": 0.1588390985580409,
+      "cdf_mean_max_error": 0.04762810994868844,
+      "bf_MAE": 0.04090186131802456
+    },
+    "9": {
+      "count": 9,
+      "curve_mean_relative_L2": 0.12539179904616038,
+      "cdf_mean_max_error": 0.042887064788443285,
+      "bf_MAE": 0.03630965244473489
+    },
+    "11": {
+      "count": 11,
+      "curve_mean_relative_L2": 0.116037575561672,
+      "cdf_mean_max_error": 0.038278988396725847,
+      "bf_MAE": 0.03939736837898316
+    }
+  },
+  "workflow_elapsed_s": 10.77446985244751,
+  "flow_training_including_extraction_s": 1.8634459972381592,
+  "tracer_training_s": 2.8271119594573975
+}

@@ -1,0 +1,16 @@
+{
+  "0": {
+    "passed": false,
+    "reason": "Coarse/fine pair incomplete or rejected"
+  },
+  "5": {
+    "BF_absolute_difference": 0.0010986459384164649,
+    "velocity_relative_L2_coarse_vs_fine": 0.08335306104346649,
+    "passed": true
+  },
+  "11": {
+    "BF_absolute_difference": 0.013217145694408683,
+    "velocity_relative_L2_coarse_vs_fine": 0.08561492275730367,
+    "passed": true
+  }
+}

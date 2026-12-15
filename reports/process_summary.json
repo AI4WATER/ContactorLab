@@ -1,0 +1,27 @@
+{
+  "execution_records": 275,
+  "case_hours": 1264.161293348074,
+  "rank_hours": 10113.290346784592,
+  "median_case_hours": 3.0150907229714923,
+  "min_case_hours": 0.039156008230315315,
+  "max_case_hours": 26.485548575785426,
+  "first_record": "2026-11-20T16:03:32.956128-05:00",
+  "last_record": "2026-12-07T22:01:33.450269-05:00",
+  "selected_case": "ex_n07_validation_01",
+  "selected_dimensions": {
+    "L": 15.445339832741144,
+    "W": 12.421190727643152,
+    "H": 1.5262368508835502,
+    "N": 7,
+    "thickness": 0.7257969685377496,
+    "Q_lps": 29.611491732964307
+  },
+  "selected_velocity_error": 0.16626171686433527,
+  "profile_x_over_L": 0.44968885562330746,
+  "selected_scalar_bf": 0.47447774892762606,
+  "selected_cfd_bf": 0.47512950450171393,
+  "selected_rtd_bf": 0.5424230334260279,
+  "workflow_seconds": 10.77446985244751,
+  "flow_seconds": 1.8634459972381592,
+  "tracer_seconds": 2.8271119594573975
+}
